@@ -1,0 +1,16 @@
+{
+  "manual_pause": false,
+  "min_confidence": 0.55,
+  "max_price": 0.72,
+  "entry_window": 11,
+  "dead_zone_low": 0.47,
+  "dead_zone_high": 0.53,
+  "trading_hours_utc_start": 0,
+  "trading_hours_utc_end": 24,
+  "priced_out_threshold": 0.15,
+  "adx_min": 22,
+  "choppiness_max": 61.8,
+  "min_price": 0.12,
+  "loss_pause_enabled": true,
+  "daily_loss_limit_enabled": false
+}

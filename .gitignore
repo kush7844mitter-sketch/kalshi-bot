@@ -1,0 +1,12 @@
+.env
+*.pem
+*.txt
+venv/
+__pycache__/
+*.pyc
+*.log
+*.jsonl
+state.json
+backtest_results.json
+price_history.jsonl
+trade_paths.jsonl
